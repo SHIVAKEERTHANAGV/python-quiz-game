@@ -9,3 +9,7 @@ A simple command-line quiz game built using Python with score tracking and user 
   
 ## Tech Used
 - Python
+
+ ## Future Improvements
+- Add timer 
+- Add multiple choice questions 
